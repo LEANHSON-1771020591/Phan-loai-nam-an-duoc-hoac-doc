@@ -1,0 +1,126 @@
+{
+  "method": "traditional",
+  "results": {
+    "success": true,
+    "timestamp": 1758819717.999048,
+    "traditional": {
+      "K-Nearest Neighbors": {
+        "accuracy": 0.9961538461538462,
+        "precision": 0.9968030690537084,
+        "recall": 0.995212256623045,
+        "f1_score": 0.9960070276313688,
+        "roc_auc": 0.9989796006393517,
+        "confusion_matrix": [
+          [
+            3357,
+            10
+          ],
+          [
+            15,
+            3118
+          ]
+        ],
+        "training_time": 1.8294792175292969
+      },
+      "Naive Bayes": {
+        "accuracy": 0.9664615384615385,
+        "precision": 0.9380823564773069,
+        "recall": 0.996169805298436,
+        "f1_score": 0.9662538699690403,
+        "roc_auc": 0.971929537840805,
+        "confusion_matrix": [
+          [
+            3161,
+            206
+          ],
+          [
+            12,
+            3121
+          ]
+        ],
+        "training_time": 0.16234612464904785
+      },
+      "Decision Tree": {
+        "accuracy": 0.9987692307692307,
+        "precision": 1,
+        "recall": 0.997446536865624,
+        "f1_score": 0.9987216363055289,
+        "roc_auc": 0.998723268432812,
+        "confusion_matrix": [
+          [
+            3367,
+            0
+          ],
+          [
+            8,
+            3125
+          ]
+        ],
+        "training_time": 0.13863372802734375
+      },
+      "Logistic Regression": {
+        "accuracy": 0.9987692307692307,
+        "precision": 1,
+        "recall": 0.997446536865624,
+        "f1_score": 0.9987216363055289,
+        "roc_auc": 0.9999400880345661,
+        "confusion_matrix": [
+          [
+            3367,
+            0
+          ],
+          [
+            8,
+            3125
+          ]
+        ],
+        "training_time": 0.1728501319885254
+      },
+      "Random Forest": {
+        "accuracy": 0.9976923076923077,
+        "precision": 1,
+        "recall": 0.995212256623045,
+        "f1_score": 0.9976003839385699,
+        "roc_auc": 0.9999530752802377,
+        "confusion_matrix": [
+          [
+            3367,
+            0
+          ],
+          [
+            15,
+            3118
+          ]
+        ],
+        "training_time": 1.2463164329528809
+      },
+      "XGBoost": {
+        "accuracy": 0.9970769230769231,
+        "precision": 0.9987187700192185,
+        "recall": 0.995212256623045,
+        "f1_score": 0.9969624300559552,
+        "roc_auc": 0.9999530752802377,
+        "confusion_matrix": [
+          [
+            3363,
+            4
+          ],
+          [
+            15,
+            3118
+          ]
+        ],
+        "training_time": 1.6809675693511963
+      }
+    },
+    "debug": {
+      "traditionalModelSaved": true,
+      "autoencoderModelSaved": true,
+      "bestModelExists": false,
+      "traditionalModelPath": "D:\\KittenWaves\\AI Mushroom Poison Prediction\\models\\traditional_model.pkl",
+      "autoencoderModelPath": "D:\\KittenWaves\\AI Mushroom Poison Prediction\\models\\autoencoder_model.pkl"
+    }
+  },
+  "timestamp": 1758819717.999048,
+  "saved_at": "2025-09-25T17:02:04.792Z"
+}

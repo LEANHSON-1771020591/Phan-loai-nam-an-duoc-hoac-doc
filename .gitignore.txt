@@ -1,0 +1,22 @@
+# Thư mục cài đặt thư viện
+node_modules/
+
+# File môi trường
+.env
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Notebook checkpoints
+*.ipynb_checkpoints
+
+# Dataset lớn
+*.csv
+*.xlsx
+
+# File model nặng
+*.pkl
+*.h5
+*.pt
+*.ckpt

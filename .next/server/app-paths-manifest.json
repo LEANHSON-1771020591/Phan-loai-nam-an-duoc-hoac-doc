@@ -1,0 +1,12 @@
+{
+  "/training/page": "app/training/page.js",
+  "/page": "app/page.js",
+  "/prediction/page": "app/prediction/page.js",
+  "/eda/page": "app/eda/page.js",
+  "/api/ml/save-results/route": "app/api/ml/save-results/route.js",
+  "/api/ml/eda-simple/route": "app/api/ml/eda-simple/route.js",
+  "/comparison/page": "app/comparison/page.js",
+  "/api/mushroom-missing-values/route": "app/api/mushroom-missing-values/route.js",
+  "/api/mushroom-stats/route": "app/api/mushroom-stats/route.js",
+  "/api/ml/training-results/route": "app/api/ml/training-results/route.js"
+}

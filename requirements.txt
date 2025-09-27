@@ -1,0 +1,25 @@
+# Mushroom Classification AI - Python Dependencies
+# Cài đặt bằng: pip install -r requirements.txt
+
+# Core ML Libraries
+pandas>=1.5.0
+numpy>=1.21.0
+scikit-learn>=1.1.0
+
+# Advanced ML Models
+xgboost>=1.6.0
+
+# Deep Learning (Optional)
+tensorflow>=2.10.0
+keras>=2.10.0
+
+# Data Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+plotly>=5.10.0
+
+# Model Persistence
+joblib>=1.2.0
+
+# Data Processing
+scipy>=1.9.0
